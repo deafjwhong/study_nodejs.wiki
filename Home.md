@@ -13,6 +13,8 @@ Node.js®는 Chrome의 V8 자바 스크립트 엔진 에 기반한 자바 스크
 2. [개발환경 구축](https://github.com/deafjwhong/study_nodejs/wiki/%5BSetup%5D-Node.JS-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 3. [How do I start with Node.js after I installed it?](https://github.com/deafjwhong/study_nodejs/wiki/How-do-I-start-with-Node.js-after-I-installed-it%3F)
 
+# 중급
+
 # 심화
 1. [Debugging Guide](https://github.com/deafjwhong/study_nodejs/wiki/Debugging-Guide)
 2. [Easy profiling for Node.js Applications](https://github.com/deafjwhong/study_nodejs/wiki/Easy-profiling-for-Node.js-Applications)
