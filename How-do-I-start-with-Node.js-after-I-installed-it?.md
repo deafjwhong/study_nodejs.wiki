@@ -17,4 +17,4 @@ server.listen(port, hostname, () => {
 ```
 After that, run your web server using `node app.js`, visit http://localhost:3000, and you will see a message 'Hello World'
 
-소스는 `tutorial/step01/exam.js` 참조.
+소스는 [tutorial/step01/exam.js](https://github.com/deafjwhong/study_nodejs/blob/master/tutorial/step01/exam.js) 참조.
