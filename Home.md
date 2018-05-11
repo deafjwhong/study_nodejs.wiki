@@ -12,14 +12,14 @@ Node.js®는 Chrome의 V8 자바 스크립트 엔진 에 기반한 자바 스크
 
 # 심화
 1. [Debugging Guide](https://github.com/deafjwhong/study_nodejs/wiki/Debugging-Guide)
-3. [Easy profiling for Node.js Applications](https://github.com/deafjwhong/study_nodejs/wiki/Easy-profiling-for-Node.js-Applications)
-4. [Dockerizing a Node.js web app](https://github.com/deafjwhong/study_nodejs/wiki/Dockerizing-a-Node.js-web-app)
-5. Overview of Blocking vs Non-Blocking
-6. The Node.js Event Loop, Timers, and process.nextTick()
-7. Don't Block the Event Loop (or the Worker Pool)
-8. Timers in Node.js
-9. Anatomy of an HTTP Transaction
-10. Working with Different Filesystems
-11. Backpressuring in Streams
-12. Domain Module Postmortem
-13. How to publish N-API package
+2. [Easy profiling for Node.js Applications](https://github.com/deafjwhong/study_nodejs/wiki/Easy-profiling-for-Node.js-Applications)
+3. [Dockerizing a Node.js web app](https://github.com/deafjwhong/study_nodejs/wiki/Dockerizing-a-Node.js-web-app)
+4. Overview of Blocking vs Non-Blocking
+5. The Node.js Event Loop, Timers, and process.nextTick()
+6. Don't Block the Event Loop (or the Worker Pool)
+7. Timers in Node.js
+8. Anatomy of an HTTP Transaction
+9. Working with Different Filesystems
+10. Backpressuring in Streams
+11. Domain Module Postmortem
+12. How to publish N-API package
