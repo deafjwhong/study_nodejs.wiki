@@ -15,9 +15,8 @@ Node.js®는 Chrome의 V8 자바 스크립트 엔진 에 기반한 자바 스크
 4. [NPM 모듈 설치 및 활용하기](https://github.com/deafjwhong/study_nodejs/wiki/NPM-%EB%AA%A8%EB%93%88-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0.)
 
 # 중급
-1. NPM 모듈 관리하기.
-2. express 프레임워크란?
-3. express 간단예제
+1. express 프레임워크란?
+2. express 간단예제
 
 # 링크
 
