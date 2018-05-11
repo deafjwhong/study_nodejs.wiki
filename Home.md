@@ -20,6 +20,7 @@ Node.js®는 Chrome의 V8 자바 스크립트 엔진 에 기반한 자바 스크
 
 # 고급
 1. RESTFul API 구현 (express 프레임워크 이용)
+2. Node.JS 와 Python 간의 커뮤니케이션 구현
 
 # 링크
 
