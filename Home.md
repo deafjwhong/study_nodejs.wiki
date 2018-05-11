@@ -8,5 +8,6 @@ Node.js®는 Chrome의 V8 자바 스크립트 엔진 에 기반한 자바 스크
 
 # 기초
 1. [Node.JS에 대해서](https://github.com/deafjwhong/study_nodejs/wiki/Node.JS에-대해서)
+2. [How to I start with Node.js after I installed it?](https://github.com/deafjwhong/study_nodejs/wiki/How-do-I-start-with-Node.js-after-I-installed-it%3F)
 
 # 심화
