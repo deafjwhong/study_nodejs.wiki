@@ -1,1 +1,1 @@
-Node.JS 에 배운 내용을 정리하는 Wiki
+Node.JS 에 대해 배우고, 실습한 내용을 정리하는 Wiki
