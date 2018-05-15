@@ -13,6 +13,7 @@ Node.js®는 Chrome의 V8 자바 스크립트 엔진 에 기반한 자바 스크
 2. [개발환경 구축](https://github.com/deafjwhong/study_nodejs/wiki/%5BSetup%5D-Node.JS-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 3. [How do I start with Node.js after I installed it?](https://github.com/deafjwhong/study_nodejs/wiki/How-do-I-start-with-Node.js-after-I-installed-it%3F)
 4. [NPM 모듈 설치 및 활용하기](https://github.com/deafjwhong/study_nodejs/wiki/NPM-%EB%AA%A8%EB%93%88-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0.)
+5. [REPL 터미널 사용법](https://github.com/deafjwhong/study_nodejs/wiki/REPL-터미널)
 
 # 중급
 1. express 프레임워크란?
